@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 <!--
-**NahuelCostaCortez/nahuelcostacortez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**nahuelcostac/nahuelcostac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -51,9 +51,9 @@ Here are some ideas to get you started:
 ### ⚙️ &nbsp;GitHub Analytics
 ㅤ
 <p align="center">
-<a href="https://github.com/nahuelcostacortez">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nahuelcostacortez&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nahuelcostacortez&layout=compact&langs_count=8&theme=algolia"/>
+<a href="https://github.com/nahuelcostac">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nahuelcostac&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nahuelcostac&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
 
