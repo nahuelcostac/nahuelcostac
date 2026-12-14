@@ -20,11 +20,11 @@ Here are some ideas to get you started:
 ### 👨🏻‍💻 &nbsp;About Me
 
 🤖 &nbsp;I´m a passionate ML&AI researcher.\
-🖥️ &nbsp;Currently working at the Metrology and Modeling Lab in the Department of Computer Science at the University of Oviedo.\
-💡 &nbsp;My research focus is on building explainable AI models for Prognosis & Health Management and decision-making.\
+🖥️ &nbsp;Currently working as an Assistant Professor in the Department of Computer Science at the University of Oviedo.\
+💡 &nbsp;My research focuses on problems where data evolves over time for diagnostic and predictive tasks, particularly in scenarios with limited data.\
 💬 &nbsp;Feel free to reach out to me if you are interested in my research, looking for colaboration, or just for some interesting discussion.\
 ✉️ &nbsp;You can shoot me an email at costanahuel@uniovi.es, I'll try to respond as soon as I can!\
-📓 &nbsp;Please have a look at my [Résumé](https://www.nahuelcosta.com/uploads/resume.pdf) for more details about me.
+📓 &nbsp;Please have a look at my [website](https://www.nahuelcosta.com) for more details about me.
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
