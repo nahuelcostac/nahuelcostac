@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 💡 &nbsp;My research focuses on problems where data evolves over time for diagnostic and predictive tasks, particularly in scenarios with limited data.\
 💬 &nbsp;Feel free to reach out to me if you are interested in my research, looking for colaboration, or just for some interesting discussion.\
 ✉️ &nbsp;You can shoot me an email at costanahuel@uniovi.es, I'll try to respond as soon as I can!\
-📓 &nbsp;Please have a look at my [website](https://www.nahuelcosta.com) for more details about me.
+📓 &nbsp;Have a look at my [website](https://www.nahuelcosta.com) for more info.
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
